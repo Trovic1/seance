@@ -14,6 +14,8 @@ the short answer, and the **Medium** explains it with evidence from your logs.
 | The planchette spells `0211` | first sighting at 02:11 UTC |
 | "Who summoned this?" | the commit just before the spirit first appeared |
 
+![Séance answering a question on the sample incident](docs/screenshot.png)
+
 Live demo: _coming soon_
 
 ## Run it
