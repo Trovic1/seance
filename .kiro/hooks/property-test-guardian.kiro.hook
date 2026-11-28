@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Property test guardian",
+  "description": "When domain logic changes, make sure each function has a property-based test for its invariant and that the suite passes.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/domain/**/*.ts", "!src/domain/**/*.test.ts"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file in src/domain changed. 1) Check that every exported function in the edited file has at least one fast-check property test in the matching *.test.ts, tied to a numbered Correctness Property in .kiro/specs/seance/design.md. Add any missing ones. 2) Run `npm test` and fix failures in the implementation, not by weakening the property. 3) Report which properties were checked."
+  }
+}

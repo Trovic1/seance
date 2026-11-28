@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+.DS_Store
+# never ignore .kiro: it is required for judging

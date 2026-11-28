@@ -1,0 +1,38 @@
+# Implementation plan: Séance
+
+- [x] 1. Project scaffold, steering, hooks, design tokens
+- [x] 2. Log parsing
+  - [x] 2.1 `parseLogs` for JSON lines and plaintext (Req 1.1–1.4)
+  - [x] 2.2 Property test: parser totality (Property 5)
+- [x] 3. Spirit clustering
+  - [x] 3.1 `normalizeSignature`, `summonSpirits`, temperaments (Req 2.1–2.5)
+  - [x] 3.2 `spiritName` deterministic names (Req 2.3)
+  - [x] 3.3 Property tests: idempotence, variable collapse, conservation, determinism (Properties 1–4)
+- [x] 4. Board geometry and planchette
+  - [x] 4.1 Glyph layout, `sanitize`, `spellPath` (Req 3.2, 4.1)
+  - [x] 4.2 Property test: board closure (Property 6)
+  - [x] 4.3 `Board` SVG + `Planchette` animation with reduced-motion and skip (Req 4.1–4.4)
+- [x] 5. Local oracle
+  - [x] 5.1 Intents: yes/no, how many, which/worst, when, goodbye (Req 3.3–3.7)
+  - [x] 5.2 Property test: oracle honesty (Property 7)
+- [ ] 6. Who summoned this? (git correlation)
+  - [ ] 6.1 Implement `src/domain/git.ts` `correlate(spirits, commits)` (Req 5.2)
+  - [ ] 6.2 Property test: suspect ordering (Property 8)
+  - [ ] 6.3 `ui/RepoLink.tsx`: fetch `https://api.github.com/repos/{owner}/{repo}/commits?per_page=100` (Req 5.1)
+  - [ ] 6.4 Add "who summoned" intent to `LocalOracle` (Req 5.3, 5.4)
+  - [ ] 6.5 Add sample commits to `src/data/sample.ts` that line up with the sample incident
+- [ ] 7. LLM oracle
+  - [ ] 7.1 `api/oracle.ts` serverless function: build compact summary, call model, validate JSON (Req 6.1–6.3)
+  - [ ] 7.2 `RemoteOracle` in `src/domain/oracle.ts` with fallback to `LocalOracle` (Req 6.2)
+  - [ ] 7.3 Unit test: invalid model JSON → local fallback
+- [ ] 8. Atmosphere
+  - [ ] 8.1 Fog layer whose density follows errors-per-minute (Req 7.1)
+  - [ ] 8.2 WebAudio drone + glyph creak, off by default (Req 7.2)
+  - [ ] 8.3 Candle-light vignette and flicker; audit `prefers-reduced-motion` (Req 7.3)
+- [ ] 9. Summon polish
+  - [ ] 9.1 Drag-and-drop file upload with a "the board grows cold…" drop state (Req 1.1)
+  - [ ] 9.2 Selecting a spirit card focuses it on the board (glow) and pre-fills a question
+- [ ] 10. Ship
+  - [ ] 10.1 Deploy (Vercel or Netlify), add the URL to README
+  - [ ] 10.2 Record the demo using `docs/demo-script.md` (< 3 min)
+  - [ ] 10.3 Fill in `docs/kiro-usage.md` with what actually happened in each Kiro feature

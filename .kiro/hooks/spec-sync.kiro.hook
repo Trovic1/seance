@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Spec sync",
+  "description": "When requirements change, keep design.md properties and tasks.md in sync.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [".kiro/specs/seance/requirements.md"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "requirements.md changed. Update .kiro/specs/seance/design.md (data models, correctness properties) and tasks.md (add unchecked tasks referencing the new acceptance criteria numbers) so all three documents agree. Do not uncheck completed tasks."
+  }
+}

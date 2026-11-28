@@ -1,0 +1,43 @@
+.medium { display: flex; flex-direction: column; gap: 0.9rem; }
+.medium__ask { display: flex; gap: 0.5rem; }
+.medium__input {
+  flex: 1; min-width: 0;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  font-size: 19px;
+}
+.medium__input::placeholder { color: var(--parchment-dim); font-style: italic; }
+.medium__chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip {
+  background: var(--mist); border: 1px solid var(--line); color: var(--parchment-dim);
+  border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 16px; cursor: pointer;
+}
+.chip:hover:not(:disabled) { color: var(--parchment); border-color: var(--gold); }
+.chip:disabled { opacity: 0.5; }
+.medium__reading { border-top: 1px solid var(--line); padding-top: 0.9rem; min-height: 180px; }
+.medium__question { margin: 0 0 0.3rem; font-style: italic; color: var(--parchment-dim); }
+.medium__spelled {
+  font-family: var(--font-board); color: var(--ectoplasm);
+  font-size: clamp(34px, 4vw, 48px); letter-spacing: 0.22em; margin: 0.2rem 0 0.6rem;
+  min-height: 1.3em; text-shadow: 0 0 18px rgba(125, 255, 176, 0.45); word-break: break-all;
+}
+.medium__cursor {
+  display: inline-block; width: 0.5em; height: 0.08em; background: var(--ectoplasm);
+  margin-left: 0.1em; animation: blink 1s steps(2) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+.medium__explanation p { margin: 0 0 0.7rem; }
+.medium__citations { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.medium__citations li { max-width: 100%; }
+.cite {
+  display: inline-block; font-size: 15px; padding: 0.15rem 0.6rem; border-radius: 6px;
+  border: 1px solid var(--line); background: var(--mist); color: var(--parchment);
+}
+.cite--spirit { border-color: var(--gold); }
+.cite--line { cursor: pointer; font-family: var(--font-mono); font-size: 13px; }
+.medium__raw {
+  white-space: pre-wrap; word-break: break-all; background: rgba(0, 0, 0, 0.4);
+  border-radius: 8px; padding: 0.5rem; margin: 0.4rem 0 0; max-width: 100%;
+}

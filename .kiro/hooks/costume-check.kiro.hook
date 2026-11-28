@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Costume check",
+  "description": "When a UI file is saved, review it against the design system steering (tokens, contrast, reduced motion, spooky-to-meaning mapping).",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/ui/**/*.tsx", "src/styles/**/*.css"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review the edited UI file against .kiro/steering/design-system.md. Flag and fix: raw hex colors instead of tokens, gold text under 16px, animation without a prefers-reduced-motion fallback, information that is only conveyed by the board/visuals and not in the transcript, and spooky decoration that doesn't map to a real concept. Keep fixes minimal."
+  }
+}

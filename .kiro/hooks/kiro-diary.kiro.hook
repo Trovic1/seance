@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Kiro usage diary",
+  "description": "Manual hook: append what just happened in this Kiro session to docs/kiro-usage.md so the Devpost write-up is written as we go.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Append a dated entry to docs/kiro-usage.md under the right heading (Specs, Hooks, Steering, MCP, PBT, Powers, Crew/CLI). Describe concretely what Kiro did in this session: which spec task, which hook fired and what it caught, which steering rule changed the output. 3–6 bullet points, factual, no marketing language."
+  }
+}

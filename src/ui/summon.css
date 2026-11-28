@@ -1,0 +1,10 @@
+.summon { max-width: 760px; margin: 6vh auto 0; display: flex; flex-direction: column; gap: 0.9rem; }
+.summon__lede { margin: 0; font-size: 21px; }
+.summon__text {
+  width: 100%; resize: vertical; background: rgba(0, 0, 0, 0.35); border: 1px solid var(--line);
+  border-radius: 10px; padding: 0.75rem; color: var(--parchment);
+}
+.summon__actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.summon__file { cursor: pointer; }
+.summon__file:focus-within { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+.summon__note { margin: 0; color: var(--parchment-dim); font-size: 16px; font-style: italic; }

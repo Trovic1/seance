@@ -1,0 +1,26 @@
+.board { width: 100%; height: auto; display: block; filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.6)); user-select: none; }
+.board__frame { stroke: var(--gold); stroke-opacity: 0.55; stroke-width: 3; }
+.board__inlay { fill: none; stroke: var(--gold); stroke-opacity: 0.25; stroke-width: 1.5; }
+.board__rule { stroke: var(--gold); stroke-opacity: 0.25; }
+.board__title { fill: var(--gold); fill-opacity: 0.7; font-family: var(--font-board); font-size: 30px; letter-spacing: 0.5em; text-anchor: middle; }
+.board__ornament { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-opacity: 0.7; }
+.board__glyph {
+  fill: var(--gold);
+  font-family: var(--font-board);
+  text-anchor: middle;
+  dominant-baseline: central;
+  transition: fill 0.25s;
+}
+.board__glyph--word { letter-spacing: 0.14em; }
+.board__glyph.is-active { fill: var(--ectoplasm); }
+
+.planchette__body {
+  fill: rgba(233, 216, 180, 0.14);
+  stroke: var(--parchment);
+  stroke-width: 2.5;
+  stroke-opacity: 0.85;
+}
+.planchette__lens { fill: rgba(125, 255, 176, 0.08); stroke: var(--gold-bright); stroke-width: 3; }
+.planchette.is-moving .planchette__lens { stroke: var(--ectoplasm); }
+.planchette__aura { fill: var(--ectoplasm); opacity: 0.12; animation: aura 2.8s ease-in-out infinite; }
+@keyframes aura { 50% { opacity: 0.22; } }

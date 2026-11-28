@@ -1,0 +1,23 @@
+:root {
+  --wood-900: #120b07;
+  --wood-800: #1c120b;
+  --wood-700: #2a1a10;
+  --wood-600: #3a2416;
+  --parchment: #e9d8b4;
+  --parchment-dim: #b9a888;
+  --gold: #c9a45c;
+  --gold-bright: #e6c47a;
+  --ectoplasm: #7dffb0;
+  --blood: #e0584f;
+  --mist: rgba(233, 216, 180, 0.06);
+  --mist-strong: rgba(233, 216, 180, 0.12);
+  --line: rgba(201, 164, 92, 0.28);
+
+  --font-board: 'IM Fell English SC', Georgia, serif;
+  --font-body: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius: 14px;
+  --glide-ms: 560;
+  --dwell-ms: 260;
+}
